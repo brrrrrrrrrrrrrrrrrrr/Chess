@@ -1,0 +1,334 @@
+.white.canmoveto.piecemove{
+    border-color: rgb(241, 74, 74);
+    border-width: 6px;
+    border-style: solid;
+    height: 88px;
+    width: 88px;
+    position: relative;
+    display: flex;
+}
+.black.canmoveto.piecemove{
+    border-color: rgb(206, 32, 61);
+    border-width: 6px;
+    border-style: solid;
+    height: 88px;
+    width: 88px;
+    position: relative;
+    display: flex;
+}
+.black.canmoveto{
+    cursor: pointer;
+}
+.white.canmoveto{
+    cursor: pointer;
+}
+#mate{
+    position: absolute;
+    display: inline-block;
+    z-index: 100;
+    top: 50%;
+    left: 43.5%;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    font-size: 50px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transform: translate(-50%, -50%);
+    width: 800px;
+    user-select: none;
+}
+#start{
+    cursor:pointer;
+    width: 700px;
+    margin: auto;
+    color:rgb(0, 8, 255);
+    -webkit-text-stroke: 3px white;
+}
+.black.checking{
+    background-color: rgb(237, 31, 31);
+}
+.white.checking{
+    background-color: rgb(239, 80, 80);
+}
+.black.mated{
+    background-color: rgb(189, 0, 0);
+}
+.black .dot{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: rgb(64, 61, 61);
+    margin: auto;
+}
+.white .dot{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: rgb(110, 106, 106);
+    margin: auto;
+}
+.white.mated{
+    background-color: rgb(189, 0, 0);
+}
+.black{
+    background-color: rgb(93, 125, 62);
+    height: 100px;
+    width: 100px;
+    position: relative;
+    display: flex;
+}
+.white{
+    background-color: rgb(236,236,211);
+    height: 100px;
+    width: 100px;
+    position: relative;
+    display: flex;
+}
+#time{
+    border: 7px rgb(93, 125, 62) solid;
+    background-color: rgb(236,236,211);
+    color: rgb(93, 125, 62);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    height: 310px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    z-index: 300;
+    width: 170px;
+    border-radius: 6px;
+}
+input{
+    color: rgb(93, 125, 62);
+    text-align: center;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    width: 50px;
+    font-size: 20px;
+}
+.submit{
+    border: 5px rgb(93, 125, 62) solid;
+    border-radius: 20px;
+    align-self: center;
+    text-align: center;
+    width: 100px;
+    background-color: rgb(236,236,211);
+    height: 70px;
+    cursor: pointer;
+}
+#tryagain{
+    color:red;
+}
+.black-h{
+    background-color: rgb(187, 192, 27);
+    height: 100px;
+    width: 100px;
+    position: relative;
+    display: inline-block;
+}
+.white-h{
+    background-color: rgb(231, 231, 61);
+    height: 100px;
+    width: 100px;
+    position: relative;
+    display: inline-block;
+}
+.board{
+    border: 3px solid black;
+    width: 800px;
+    height: 800px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    position: relative;
+}
+.everything{
+    width: 1055px;
+    margin: auto;
+    padding: 50px;
+    display: flex;
+}
+.timers{
+    margin-left:100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.blackTimer{
+    color: rgb(93, 125, 62);
+    margin-top: 50px;
+    height: 55px;
+    background-color: rgb(195, 195, 177);
+    width: 150px;
+    text-align: center;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    border:6px rgb(93, 125, 62) solid;
+    cursor: default;
+    border-radius: 5px;
+}
+.blackTimer.running{
+    background-color: rgb(236,236,211);
+}
+.whiteTimer{
+    color: rgb(93, 125, 62);
+    margin-bottom: 50px;
+    height: 55px;
+    background-color: rgb(195, 195, 177);
+    width: 150px;
+    text-align: center;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    border:6px rgb(93, 125, 62) solid;
+    align-self: flex-end;
+    cursor: default;
+    border-radius: 5px;
+}
+.whiteTimer.running{
+    background-color: rgb(236,236,211);
+}
+.black .number{
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(236,236,211);
+    z-index: 1;
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    cursor:default;
+    user-select: none;
+}
+.white .number{
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(93, 125, 62);
+    position: absolute;
+    z-index: 1;
+    top: 5px;
+    left: 5px;
+    cursor:default;
+    user-select: none;
+}
+.white .letter{
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(93, 125, 62);
+    position: absolute;
+    z-index: 1;
+    bottom: 5px;
+    right: 5px;
+    cursor:default;
+    user-select: none;
+}
+.black .letter{
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(236,236,211);
+    position: absolute;
+    z-index: 1;
+    bottom: 5px;
+    right: 5px;
+    cursor:default;
+    user-select: none;
+}
+.black-h .number{
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(236,236,211);
+    z-index: 1;
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    cursor:default;
+    user-select: none;
+}
+.white-h .number{
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(93, 125, 62);
+    position: absolute;
+    z-index: 1;
+    top: 5px;
+    left: 5px;
+    cursor:default;
+    user-select: none;
+}
+.white-h .letter{
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(93, 125, 62);
+    position: absolute;
+    z-index: 1;
+    bottom: 5px;
+    right: 5px;
+    cursor:default;
+    user-select: none;
+}
+.black-h .letter{
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(236,236,211);
+    position: absolute;
+    z-index: 1;
+    bottom: 5px;
+    right: 5px;
+    cursor:default;
+    user-select: none;
+}
+#selectionwhite{
+    padding: 0px;
+    z-index: 5000;
+    width: 200px;
+    height: 200px;
+}
+#selectionblack{
+    padding: 0px;
+    z-index: 5000;
+    width: 200px;
+    height: 200px;
+    
+}
+.select{
+    background-color: white;
+    padding: 0px;
+    width: 98px;
+    height: 98px;
+    display: block;
+    position: relative;
+    border: 1px black solid;
+}
+img{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    -webkit-user-drag: none;
+}
+.dragging{
+    position: absolute;
+    z-index: 2;
+    pointer-events: none;
+}
+body{
+    align-content: center;
+    align-self: center;
+    position: relative;
+    background-color: rgb(50, 58, 59);
+    user-select: none;
+}
